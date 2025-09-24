@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🎁 Recompensas online grátis. En...</title>
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><text y='14' font-size='14'>🎁</text></svg>" type="image/svg+xml">
+    
+    <!-- Meta tags para Discord/WhatsApp/Telegram previews -->
+    <meta property="og:title" content="🎁 AMPLA - Recompensas Grátis">
+    <meta property="og:description" content="Resgate. Ganhe. Participe. Ganhe Robux, Diamantes, Skins e muito mais! 11.200+ usuários online agora.">
+    <meta property="og:image" content="https://i.imgur.com/placeholder-roblox-preview.png">
+    <meta property="og:url" content="https://seu-site.com">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="AMPLA Club Rewards">
+    
+    <!-- Meta tags para Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="🎁 AMPLA - Recompensas Grátis">
+    <meta name="twitter:description" content="Resgate. Ganhe. Participe. Ganhe Robux, Diamantes, Skins e muito mais!">
+    <meta name="twitter:image" content="https://i.imgur.com/placeholder-roblox-preview.png">
+    
+    <!-- Meta description para SEO -->
+    <meta name="description" content="Ganhe recompensas grátis no Roblox! Robux, skins, diamantes e muito mais. Junte-se a mais de 11.200 usuários online.">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #8B5CF6, #A855F7, #C084FC);
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        .hero-section {
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 600"><rect width="1200" height="600" fill="%23553C9A"/><circle cx="100" cy="100" r="50" fill="%23FF6B6B" opacity="0.7"/><rect x="200" y="150" width="80" height="80" fill="%2351CF66" opacity="0.8"/><circle cx="350" cy="200" r="40" fill="%23FFD43B" opacity="0.6"/><rect x="500" y="80" width="60" height="60" fill="%2374C0FC" opacity="0.7"/><circle cx="650" cy="250" r="35" fill="%23FF8787" opacity="0.8"/><rect x="800" y="120" width="70" height="70" fill="%2363E6BE" opacity="0.6"/><circle cx="950" cy="180" r="45" fill="%23FFB3BA" opacity="0.7"/><rect x="1100" y="220" width="50" height="50" fill="%237950F2" opacity="0.8"/></svg>') center/cover,
+                        linear-gradient(135deg, rgba(139, 92, 246, 0.9), rgba(168, 85, 247, 0.9));
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .floating-shapes {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 1;
+        }
+
+        .shape {
+            position: absolute;
+            opacity: 0.6;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .shape:nth-child(1) {
+            width: 60px;
+            height: 60px;
+            background: #FF6B6B;
+            border-radius: 50%;
+            top: 10%;
+            left: 10%;
+            animation-delay: 0s;
+        }
+
+        .shape:nth-child(2) {
+            width: 80px;
+            height: 80px;
+            background: #51CF66;
+            top: 20%;
+            right: 15%;
+            animation-delay: 1s;
+        }
+
+        .shape:nth-child(3) {
+            width: 50px;
+            height: 50px;
+            background: #FFD43B;
+            border-radius: 50%;
+            bottom: 30%;
+            left: 20%;
+            animation-delay: 2s;
+        }
+
+        .shape:nth-child(4) {
+            width: 70px;
+            height: 70px;
+            background: #74C0FC;
+            bottom: 20%;
+            right: 10%;
+            animation-delay: 3s;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(180deg); }
+        }
+
+        .header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            position: relative;
+            z-index: 10;
+        }
+
+        .logo {
+            font-size: 3rem;
+            font-weight: bold;
+            color: white;
+            text-shadow: 3px 3px 6px rgba(0,0,0,0.3);
+            letter-spacing: 8px;
+        }
+
+        .download-btn-header {
+            background: rgba(255,255,255,0.2);
+            color: white;
+            padding: 12px 25px;
+            border: 2px solid rgba(255,255,255,0.3);
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .download-btn-header:hover {
+            background: rgba(255,255,255,0.3);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .main-content {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 50px 20px;
+            position: relative;
+            z-index: 5;
+        }
+
+        .main-title {
+            font-size: 4rem;
+            font-weight: bold;
+            color: white;
+            margin-bottom: 30px;
+            text-shadow: 3px 3px 10px rgba(0,0,0,0.4);
+            line-height: 1.2;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            color: rgba(255,255,255,0.9);
+            margin-bottom: 40px;
+            max-width: 600px;
+            line-height: 1.6;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+        }
+
+        .download-btn-main {
+            background: linear-gradient(45deg, #E91E63, #9C27B0);
+            color: white;
+            padding: 18px 50px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 8px 25px rgba(233, 30, 99, 0.4);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            text-decoration: none;
+            display: inline-block;
+        }
+
+        .download-btn-main:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(233, 30, 99, 0.6);
+            background: linear-gradient(45deg, #F06292, #BA68C8);
+        }
+
+        .user-count {
+            margin-top: 20px;
+            color: rgba(255,255,255,0.8);
+            font-size: 1rem;
+        }
+
+        .bottom-section {
+            background: rgba(255,255,255,0.95);
+            padding: 60px 20px;
+            text-align: center;
+            position: relative;
+            z-index: 10;
+        }
+
+        .bottom-title {
+            font-size: 2.5rem;
+            color: #7C3AED;
+            margin-bottom: 30px;
+            font-weight: bold;
+        }
+
+        .bottom-description {
+            font-size: 1.1rem;
+            color: #4B5563;
+            max-width: 800px;
+            margin: 0 auto;
+            line-height: 1.8;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 50px;
+            max-width: 1000px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .feature-card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: all 0.3s ease;
+            border: 3px solid transparent;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.15);
+            border-color: #E91E63;
+        }
+
+        .feature-icon {
+            width: 60px;
+            height: 60px;
+            background: linear-gradient(45deg, #E91E63, #9C27B0);
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+        }
+
+        .feature-title {
+            font-size: 1.3rem;
+            font-weight: bold;
+            color: #7C3AED;
+            margin-bottom: 15px;
+        }
+
+        .feature-description {
+            color: #6B7280;
+            line-height: 1.6;
+        }
+
+        @media (max-width: 768px) {
+            .header {
+                padding: 15px 20px;
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            .logo {
+                font-size: 2rem;
+                letter-spacing: 4px;
+            }
+
+            .main-title {
+                font-size: 2.5rem;
+            }
+
+            .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .bottom-title {
+                font-size: 2rem;
+            }
+
+            .features {
+                grid-template-columns: 1fr;
+                gap: 20px;
+            }
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+    </style>
+</head>
+<body>
+    <div class="hero-section">
+        <div class="floating-shapes">
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+            <div class="shape"></div>
+        </div>
+        
+        <header class="header">
+            <div class="logo">AMPLA</div>
+            <a href="https://www.roblox.com/share?code=0ed397d089bdf9439b7ee2777150bf77&type=Server" class="download-btn-header" target="_blank">Tabela de Preços/Robux</a>
+        </header>
+
+        <main class="main-content">
+            <h1 class="main-title">Resgate. Ganhe. Participe.</h1>
+            <p class="subtitle">
+                Ganhe recompensas a partir de missões feitas, você pode ganhar vários tipos de recompensas. A comunidade de membros do Club Rewards está cheia de possibilidades.
+            </p>
+            <a href="https://www.roblox.com/share?code=0ed397d089bdf9439b7ee2777150bf77&type=Server" class="download-btn-main pulse" target="_blank">TABELA DE PREÇOS/ROBUX</a>
+            <p class="user-count">11200 usuários online neste momento</p>
+        </main>
+    </div>
+
+    <section class="bottom-section">
+        <h2 class="bottom-title">Descubra, Ganhe, Divirta-se - Faça parte da comunidade!</h2>
+        <p class="bottom-description">
+            Estar sem Robux, Diamantes, Skins e entre muitas outra coisas é história antiga! O Club Rewards está cheio de missões. Milhares de membros de todo o mundo formam uma comunidade incrível cheia de recompensas. Ganhe, e aproveite suas recompensas - Club Rewards tem tudo. O que você está esperando? Baixe agora gratuitamente, e prepare suas próprias recompensas!
+        </p>
+
+        <div class="features">
+            <div class="feature-card">
+                <div class="feature-icon">🎮</div>
+                <h3 class="feature-title">Jogos Incríveis</h3>
+                <p class="feature-description">Acesse milhares de jogos criados pela comunidade com experiências únicas e divertidas.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">💎</div>
+                <h3 class="feature-title">Recompensas Exclusivas</h3>
+                <p class="feature-description">Ganhe Robux, skins e itens premium completando missões e desafios diários.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">👥</div>
+                <h3 class="feature-title">Comunidade Ativa</h3>
+                <p class="feature-description">Conecte-se com milhares de jogadores ao redor do mundo e faça novos amigos.</p>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Adiciona interatividade aos botões
+        document.querySelectorAll('a[href*="roblox.com"]').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                // Efeito de clique
+                this.style.transform = 'scale(0.95)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 100);
+                
+                // Link já funciona automaticamente, não precisa preventDefault
+            });
+        });
+
+        // Efeito parallax suave nas formas flutuantes
+        window.addEventListener('mousemove', function(e) {
+            const shapes = document.querySelectorAll('.shape');
+            const x = e.clientX / window.innerWidth;
+            const y = e.clientY / window.innerHeight;
+            
+            shapes.forEach((shape, index) => {
+                const speed = (index + 1) * 0.5;
+                const xMove = (x - 0.5) * speed * 20;
+                const yMove = (y - 0.5) * speed * 20;
+                
+                shape.style.transform += ` translate(${xMove}px, ${yMove}px)`;
+            });
+        });
+
+        // Contador de usuários animado
+        function animateCounter() {
+            const counter = document.querySelector('.user-count');
+            let current = 11200;
+            
+            setInterval(() => {
+                const change = Math.floor(Math.random() * 21) - 10; // -10 a +10
+                current = Math.max(11000, Math.min(12000, current + change));
+                counter.textContent = `${current} usuários online neste momento`;
+            }, 3000);
+        }
+
+        // Inicia animações quando a página carrega
+        window.addEventListener('load', () => {
+            animateCounter();
+            
+            // Adiciona animação de entrada aos cards
+            const cards = document.querySelectorAll('.feature-card');
+            cards.forEach((card, index) => {
+                setTimeout(() => {
+                    card.style.opacity = '0';
+                    card.style.transform = 'translateY(50px)';
+                    card.style.transition = 'all 0.6s ease';
+                    
+                    setTimeout(() => {
+                        card.style.opacity = '1';
+                        card.style.transform = 'translateY(0)';
+                    }, 100);
+                }, index * 200);
+            });
+        });
+    </script>
+</body>
+</html>
